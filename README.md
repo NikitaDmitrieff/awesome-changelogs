@@ -51,6 +51,7 @@ Changelogs worth studying -- clear writing, consistent format, user-focused.
 - [release-please](https://github.com/googleapis/release-please) - Automates releases based on conventional commits with changelog generation.
 - [lerna-changelog](https://github.com/lerna/lerna-changelog) - Generate changelogs for Lerna monorepos from merged PRs.
 - [semantic-release](https://github.com/semantic-release/semantic-release) - Fully automated version management and changelog generation based on commit messages.
+- [shiplog](https://github.com/engincanklmci/shiplog) - Groups Conventional Commits into a sectioned CHANGELOG.md and suggests the next semver tag, as a single zero-dependency Node file; built with AI assistance.
 
 ### CLI Tools
 
