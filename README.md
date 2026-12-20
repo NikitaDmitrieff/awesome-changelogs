@@ -63,6 +63,7 @@ Changelogs worth studying -- clear writing, consistent format, user-focused.
 
 - [changelogdev-widget](https://www.npmjs.com/package/changelogdev-widget) - Embeddable changelog widget for any website. Show updates in-app.
 - [headway](https://headwayapp.co/widget) - Changelog widget with notification badges.
+- [PatchBeam](https://patchbeam.nvkhang96.workers.dev) - Lightweight <8KB Shadow DOM embeddable changelog widget with unread badge and emoji reactions.
 
 ## Hosted Changelog Services
 
@@ -74,12 +75,14 @@ Changelogs worth studying -- clear writing, consistent format, user-focused.
 - [Canny](https://canny.io) - Feature request tracking with built-in changelog.
 - [LaunchNotes](https://www.launchnotes.com) - Release communication platform for product teams.
 - [LogSnag](https://logsnag.com) - Event tracking with public changelog feature.
+- [PatchBeam](https://patchbeam.nvkhang96.workers.dev) - Lightweight hosted changelog widget, SSR release page, RSS 2.0/JSON Feed, and API on Cloudflare Workers. Free tier available.
 
 ## GitHub Actions
 
 - [changelog-action](https://github.com/NikitaDmitrieff/changelog-action) - Automatically create changelog entries from GitHub releases.
 - [release-drafter](https://github.com/release-drafter/release-drafter) - Draft release notes as PRs are merged.
 - [changelog-ci](https://github.com/saadmk11/changelog-ci) - Automatically generate changelogs on pull requests.
+- [patchbeam-action](https://github.com/nvkhang96/patchbeam-action) - Zero-dependency action to automatically publish GitHub Releases to a PatchBeam changelog widget.
 
 ## Changelog Standards
 
