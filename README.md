@@ -74,6 +74,7 @@ Changelogs worth studying -- clear writing, consistent format, user-focused.
 - [Canny](https://canny.io) - Feature request tracking with built-in changelog.
 - [LaunchNotes](https://www.launchnotes.com) - Release communication platform for product teams.
 - [LogSnag](https://logsnag.com) - Event tracking with public changelog feature.
+- [Feedvote](https://feedvote.app) - Hosted changelog with RSS feeds, embeddable widget, public roadmap, and feedback boards (free tier available).
 
 ## GitHub Actions
 
